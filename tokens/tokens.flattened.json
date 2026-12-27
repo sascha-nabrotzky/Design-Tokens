@@ -1,217 +1,89 @@
 {
-  "space": {
-    "2": {
-      "$value": "2",
-      "$type": "spacing",
-      "$description": "Haarlinien-Abstände, extrem feine UI-Tweakings. "
-    },
-    "4": {
-      "$value": "4",
-      "$type": "spacing",
-      "$description": "Sehr kompakt. Perfekt für den Abstand zwischen Label und Input oder Badges."
-    },
-    "8": {
-      "$value": "8",
-      "$type": "spacing",
-      "$description": "Die Basis-Einheit. Typischer Abstand zwischen Icon und Text oder Listen-Elementen. "
-    },
-    "12": {
-      "$value": "12",
-      "$type": "spacing",
-      "$description": "Der harmonische Zwischenschritt für kompakte Paddings (z.B. in Tabellen). "
-    },
-    "16": {
-      "$value": "16",
-      "$type": "spacing",
-      "$description": "Der globale Standard. Ideales Standard-Padding für Karten und Container. "
-    },
-    "24": {
-      "$value": "24",
-      "$type": "spacing",
-      "$description": "Großzügiges Padding für größere Desktop-Komponenten oder Hero-Cards. "
-    },
-    "32": {
-      "$value": "32",
-      "$type": "spacing",
-      "$description": "Beginn des Makro-Layouts. Abstand zwischen logischen Sektionen. "
-    },
-    "48": {
-      "$value": "48",
-      "$type": "spacing",
-      "$description": "Großer Abstand. Perfekt für Grid-Gaps oder White-Space auf Landingpages. "
-    },
-    "64": {
-      "$value": "64",
-      "$type": "spacing",
-      "$description": "Starker visueller Bruch. Abstand zwischen Hauptbereichen (z.B. Header zu Content). "
-    },
-    "96": {
-      "$value": "96",
-      "$type": "spacing",
-      "$description": "Maximaler Weißraum für großzügige Desktop-Layouts."
-    },
-    "128": {
-      "$value": "128",
-      "$type": "spacing",
-      "$description": ""
-    }
-  },
-  "serif": {
-    "$value": [
-      "Americana BT"
-    ],
-    "$type": "fontFamilies",
-    "$description": ""
-  },
-  "tracking": {
-    "xs": {
-      "$value": "0.05",
-      "$type": "letterSpacing",
-      "$description": ""
-    },
-    "sm": {
-      "$value": "0.15",
-      "$type": "letterSpacing",
-      "$description": ""
-    }
-  },
   "font-size": {
-    "3xl": {
-      "$value": "44",
-      "$type": "fontSizes",
-      "$description": ""
+    "desktop": {
+      "2xl": {
+        "$value": "35",
+        "$type": "fontSizes",
+        "$description": ""
+      },
+      "5xl": {
+        "$value": "69",
+        "$type": "fontSizes",
+        "$description": ""
+      },
+      "4xl": {
+        "$value": "55",
+        "$type": "fontSizes",
+        "$description": ""
+      },
+      "sm": {
+        "$value": "14",
+        "$type": "fontSizes",
+        "$description": ""
+      },
+      "xl": {
+        "$value": "28",
+        "$type": "fontSizes",
+        "$description": ""
+      },
+      "lg": {
+        "$value": "23",
+        "$type": "fontSizes",
+        "$description": ""
+      },
+      "3xl": {
+        "$value": "44",
+        "$type": "fontSizes",
+        "$description": ""
+      },
+      "base": {
+        "$value": "18",
+        "$type": "fontSizes",
+        "$description": ""
+      }
     },
-    "4xl": {
-      "$value": "55",
-      "$type": "fontSizes",
-      "$description": ""
-    },
-    "2xl": {
-      "$value": "35",
-      "$type": "fontSizes",
-      "$description": ""
-    },
-    "base": {
-      "$value": "18",
-      "$type": "fontSizes",
-      "$description": ""
-    },
-    "lg": {
-      "$value": "23",
-      "$type": "fontSizes",
-      "$description": ""
-    },
-    "xl": {
-      "$value": "28",
-      "$type": "fontSizes",
-      "$description": ""
-    },
-    "6xl": {
-      "$value": "120",
-      "$type": "fontSizes",
-      "$description": ""
-    },
-    "5xl": {
-      "$value": "69",
-      "$type": "fontSizes",
-      "$description": ""
-    },
-    "sm": {
-      "$value": "14",
-      "$type": "fontSizes",
-      "$description": ""
+    "mobile": {
+      "sm": {
+        "$value": "13.33",
+        "$type": "fontSizes",
+        "$description": ""
+      },
+      "base": {
+        "$value": "18",
+        "$type": "fontSizes",
+        "$description": ""
+      },
+      "lg": {
+        "$value": "20",
+        "$type": "fontSizes",
+        "$description": ""
+      },
+      "xl": {
+        "$value": "23",
+        "$type": "fontSizes",
+        "$description": ""
+      },
+      "2xl": {
+        "$value": "28",
+        "$type": "fontSizes",
+        "$description": ""
+      },
+      "3xl": {
+        "$value": "33",
+        "$type": "fontSizes",
+        "$description": ""
+      },
+      "4xl": {
+        "$value": "40",
+        "$type": "fontSizes",
+        "$description": ""
+      },
+      "5xl": {
+        "$value": "48",
+        "$type": "fontSizes",
+        "$description": ""
+      }
     }
-  },
-  "regular": {
-    "$value": "400",
-    "$type": "fontWeights",
-    "$description": ""
-  },
-  "border-radius": {
-    "4": {
-      "$value": "4",
-      "$type": "borderRadius",
-      "$description": ""
-    },
-    "8": {
-      "$value": "8",
-      "$type": "borderRadius",
-      "$description": ""
-    },
-    "12": {
-      "$value": "12",
-      "$type": "borderRadius",
-      "$description": ""
-    },
-    "16": {
-      "$value": "16",
-      "$type": "borderRadius",
-      "$description": ""
-    },
-    "24": {
-      "$value": "24",
-      "$type": "borderRadius",
-      "$description": ""
-    },
-    "32": {
-      "$value": "32",
-      "$type": "borderRadius",
-      "$description": ""
-    },
-    "9999": {
-      "$value": "9999",
-      "$type": "borderRadius",
-      "$description": ""
-    }
-  },
-  "size": {
-    "12": {
-      "$value": "12",
-      "$type": "dimension",
-      "$description": ""
-    },
-    "16": {
-      "$value": "16",
-      "$type": "dimension",
-      "$description": "Kleine Inline-Icons (z.B. in Text-Links), Status-Indikatoren. "
-    },
-    "20": {
-      "$value": "20",
-      "$type": "dimension",
-      "$description": "Kompakte Icons für dichte Listen oder kleine Buttons."
-    },
-    "24": {
-      "$value": "24",
-      "$type": "dimension",
-      "$description": "Standard-Icon-Größe für das gesamte System (Material/​​​Apple-Standard)."
-    },
-    "32": {
-      "$value": "32",
-      "$type": "dimension",
-      "$description": "Große Icons oder kleine Profilbilder (Avatare) in Navigationsleisten."
-    },
-    "40": {
-      "$value": "40",
-      "$type": "dimension",
-      "$description": "Standard-Avatar für Kontaktlisten oder User-Profile."
-    },
-    "48": {
-      "$value": "48",
-      "$type": "dimension",
-      "$description": "Große Avatare, Logos oder quadratische Medien-Thumbnails. "
-    }
-  },
-  "sans-serif": {
-    "$value": [
-      "Source Sans 3"
-    ],
-    "$type": "fontFamilies",
-    "$description": ""
-  },
-  "bold": {
-    "$value": "700",
-    "$type": "fontWeights",
-    "$description": ""
   },
   "color": {
     "sand": {
@@ -358,77 +230,243 @@
       }
     }
   },
+  "space": {
+    "2": {
+      "$value": "2",
+      "$type": "spacing",
+      "$description": "Haarlinien-Abstände, extrem feine UI-Tweakings. "
+    },
+    "4": {
+      "$value": "4",
+      "$type": "spacing",
+      "$description": "Sehr kompakt. Perfekt für den Abstand zwischen Label und Input oder Badges."
+    },
+    "8": {
+      "$value": "8",
+      "$type": "spacing",
+      "$description": "Die Basis-Einheit. Typischer Abstand zwischen Icon und Text oder Listen-Elementen. "
+    },
+    "12": {
+      "$value": "12",
+      "$type": "spacing",
+      "$description": "Der harmonische Zwischenschritt für kompakte Paddings (z.B. in Tabellen). "
+    },
+    "16": {
+      "$value": "16",
+      "$type": "spacing",
+      "$description": "Der globale Standard. Ideales Standard-Padding für Karten und Container. "
+    },
+    "24": {
+      "$value": "24",
+      "$type": "spacing",
+      "$description": "Großzügiges Padding für größere Desktop-Komponenten oder Hero-Cards. "
+    },
+    "32": {
+      "$value": "32",
+      "$type": "spacing",
+      "$description": "Beginn des Makro-Layouts. Abstand zwischen logischen Sektionen. "
+    },
+    "48": {
+      "$value": "48",
+      "$type": "spacing",
+      "$description": "Großer Abstand. Perfekt für Grid-Gaps oder White-Space auf Landingpages. "
+    },
+    "64": {
+      "$value": "64",
+      "$type": "spacing",
+      "$description": "Starker visueller Bruch. Abstand zwischen Hauptbereichen (z.B. Header zu Content). "
+    },
+    "96": {
+      "$value": "96",
+      "$type": "spacing",
+      "$description": "Maximaler Weißraum für großzügige Desktop-Layouts."
+    },
+    "128": {
+      "$value": "128",
+      "$type": "spacing",
+      "$description": ""
+    }
+  },
+  "font-family": {
+    "serif": {
+      "$value": [
+        "Noto Serif Display"
+      ],
+      "$type": "fontFamilies",
+      "$description": ""
+    },
+    "sans-serif": {
+      "$value": [
+        "Source Sans 3"
+      ],
+      "$type": "fontFamilies",
+      "$description": ""
+    }
+  },
+  "font-weight": {
+    "regular": {
+      "$value": "400",
+      "$type": "fontWeights",
+      "$description": ""
+    },
+    "bold": {
+      "$value": "600",
+      "$type": "fontWeights",
+      "$description": ""
+    }
+  },
+  "size": {
+    "12": {
+      "$value": "12",
+      "$type": "dimension",
+      "$description": ""
+    },
+    "16": {
+      "$value": "16",
+      "$type": "dimension",
+      "$description": "Kleine Inline-Icons (z.B. in Text-Links), Status-Indikatoren. "
+    },
+    "20": {
+      "$value": "20",
+      "$type": "dimension",
+      "$description": "Kompakte Icons für dichte Listen oder kleine Buttons."
+    },
+    "24": {
+      "$value": "24",
+      "$type": "dimension",
+      "$description": "Standard-Icon-Größe für das gesamte System (Material/​​​Apple-Standard)."
+    },
+    "32": {
+      "$value": "32",
+      "$type": "dimension",
+      "$description": "Große Icons oder kleine Profilbilder (Avatare) in Navigationsleisten."
+    },
+    "40": {
+      "$value": "40",
+      "$type": "dimension",
+      "$description": "Standard-Avatar für Kontaktlisten oder User-Profile."
+    },
+    "48": {
+      "$value": "48",
+      "$type": "dimension",
+      "$description": "Große Avatare, Logos oder quadratische Medien-Thumbnails. "
+    }
+  },
+  "letter-spacing": {
+    "xs": {
+      "$value": "0.05",
+      "$type": "letterSpacing",
+      "$description": ""
+    },
+    "sm": {
+      "$value": "0.15",
+      "$type": "letterSpacing",
+      "$description": ""
+    }
+  },
+  "border-radius": {
+    "4": {
+      "$value": "4",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "8": {
+      "$value": "8",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "12": {
+      "$value": "12",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "16": {
+      "$value": "16",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "24": {
+      "$value": "24",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "32": {
+      "$value": "32",
+      "$type": "borderRadius",
+      "$description": ""
+    },
+    "9999": {
+      "$value": "9999",
+      "$type": "borderRadius",
+      "$description": ""
+    }
+  },
   "sem": {
     "font-size": {
       "hero": {
-        "$value": "{font-size.5xl}",
+        "$value": "{font-size.desktop.5xl}",
         "$type": "fontSizes",
         "$description": ""
       },
       "body": {
-        "$value": "{font-size.base}",
+        "$value": "{font-size.desktop.base}",
         "$type": "fontSizes",
         "$description": ""
       },
       "label": {
-        "$value": "{font-size.base}",
-        "$type": "fontSizes",
-        "$description": ""
-      },
-      "hero-accent": {
-        "$value": "{font-size.6xl}",
+        "$value": "{font-size.desktop.base}",
         "$type": "fontSizes",
         "$description": ""
       },
       "intro-text": {
-        "$value": "{font-size.lg}",
+        "$value": "{font-size.desktop.lg}",
         "$type": "fontSizes",
         "$description": ""
       },
       "body-small": {
-        "$value": "{font-size.sm}",
+        "$value": "{font-size.desktop.sm}",
         "$type": "fontSizes",
         "$description": ""
       },
       "label-small": {
-        "$value": "{font-size.sm}",
+        "$value": "{font-size.desktop.sm}",
         "$type": "fontSizes",
         "$description": ""
       },
       "caption": {
-        "$value": "{font-size.sm}",
+        "$value": "{font-size.desktop.sm}",
         "$type": "fontSizes",
         "$description": ""
       },
       "headline": {
         "03": {
-          "$value": "{font-size.2xl}",
+          "$value": "{font-size.desktop.2xl}",
           "$type": "fontSizes",
           "$description": ""
         },
         "02": {
-          "$value": "{font-size.3xl}",
+          "$value": "{font-size.desktop.3xl}",
           "$type": "fontSizes",
           "$description": ""
         },
         "04": {
-          "$value": "{font-size.xl}",
+          "$value": "{font-size.desktop.xl}",
           "$type": "fontSizes",
           "$description": ""
         },
         "05": {
-          "$value": "{font-size.lg}",
+          "$value": "{font-size.desktop.lg}",
           "$type": "fontSizes",
           "$description": ""
         },
         "01": {
-          "$value": "{font-size.4xl}",
+          "$value": "{font-size.desktop.4xl}",
           "$type": "fontSizes",
           "$description": ""
         }
       },
       "button": {
-        "$value": "{font-size.base}",
+        "$value": "{font-size.desktop.base}",
         "$type": "fontSizes",
         "$description": ""
       }
@@ -599,6 +637,21 @@
           "$value": "{space.32}",
           "$type": "spacing",
           "$description": ""
+        },
+        "2xl": {
+          "$value": "{space.64}",
+          "$type": "spacing",
+          "$description": ""
+        },
+        "3xl": {
+          "$value": "{space.96}",
+          "$type": "spacing",
+          "$description": ""
+        },
+        "4xl": {
+          "$value": "{space.128}",
+          "$type": "spacing",
+          "$description": ""
         }
       },
       "padding": {
@@ -624,6 +677,21 @@
         },
         "xl": {
           "$value": "{space.32}",
+          "$type": "spacing",
+          "$description": ""
+        },
+        "2xl": {
+          "$value": "{space.64}",
+          "$type": "spacing",
+          "$description": ""
+        },
+        "3xl": {
+          "$value": "{space.96}",
+          "$type": "spacing",
+          "$description": ""
+        },
+        "4xl": {
+          "$value": "{space.128}",
           "$type": "spacing",
           "$description": ""
         }
